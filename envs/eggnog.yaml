@@ -1,0 +1,8 @@
+name: metaprot-eggnog
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - eggnog-mapper=2.1.11
+  - wget

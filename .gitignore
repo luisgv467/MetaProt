@@ -1,0 +1,48 @@
+# Snakemake and Conda environments
+.snakemake/
+.conda/
+conda/
+
+# Personal sample lists
+samples.txt
+metagenome_paths.txt
+
+# Personal cluster configuration
+config/lfs/
+config/lfs_cluster.json
+config/config.local.yml
+
+# Genome and protein sequences
+*.fa
+*.fasta
+*.fna
+*.faa
+*.fastq
+*.fastq.gz
+*.gbk
+*.gbff
+
+# Databases
+databases/
+*.dmnd
+*.hmm
+*.h3f
+*.h3i
+*.h3m
+*.h3p
+*.db
+*.sqlite
+
+# Results and intermediate files
+Results/
+results/
+output/
+logs/
+test/
+*done.txt
+
+# Temporary files
+*.log
+*.tmp
+__pycache__/
+.DS_Store

@@ -1,0 +1,7 @@
+name: metaprot-antismash
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - antismash=6.0.0

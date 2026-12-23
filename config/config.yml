@@ -1,0 +1,20 @@
+# Paths may be absolute or relative to the repository root.
+input_path: "genomes"
+samples: "samples.txt"
+output: "output"
+
+# KofamScan is included in the original workflow; disable if not needed.
+run_kofam: true
+
+databases:
+  bakta: "/path/to/bakta/db"
+  eggnog: "/path/to/eggnog-data"
+  kofam_profiles: "/path/to/kofam/profiles"
+  kofam_ko_list: "/path/to/kofam/ko_list"
+  antismash: "/path/to/antismash-databases"
+
+threads:
+  bakta: 4
+  eggnog: 8
+  kofam: 8
+  antismash: 8
